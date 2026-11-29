@@ -79,12 +79,10 @@
 
 ---
 
-### 🏆 GitHub Trophies
+### 🔥 GitHub Streak
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=achmadtifli-web&theme=tokyonight&no-frame=true&margin-w=15" alt="achmadtifli-web trophies" />
-  </a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=achmadtifli-web&theme=tokyonight&hide_border=true" alt="achmadtifli-web streak" />
 </p>
 
 ---
@@ -92,7 +90,7 @@
 ### ✍️ Random Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Random Dev Quote" />
 </p>
 
 ---
