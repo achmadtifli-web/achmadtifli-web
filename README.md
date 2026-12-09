@@ -73,8 +73,7 @@
 ### 📊 GitHub Stats :
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=achmadtifli-web&show_icons=true&locale=en&theme=tokyonight" alt="achmadtifli-web stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=achmadtifli-web&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="achmadtifli-web top langs" />
+  <img src="./github-metrics.svg" alt="achmadtifli-web metrics" />
 </p>
 
 ---
